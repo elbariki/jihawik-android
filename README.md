@@ -1,2 +1,2 @@
-# jihawik-android
- جهويك – تطبيق التربية الإسلامية للأولى بكالوريا
+# جهويك – Android
+Projet Android indépendant. Créer un nouveau dépôt GitHub, importer tous les fichiers en conservant les dossiers (y compris .github), puis Actions > Build Jihawik APK > Run workflow. Télécharger Jihawik-APK dans Artifacts et extraire Jihawik.apk. APK de test signé avec une clé debug ; pour une diffusion durable, utiliser une clé de signature stable. Les fiches et QCM sont intégrés ; les liens vers les cours complets et examens ouvrent le site dans le navigateur et nécessitent Internet. Aucun accès Internet demandé par l'application elle-même.
